@@ -1,8 +1,8 @@
-###What is Git?
+**What is Git?**
 
 Git is a version control system that handles data in a different way than traditional version control systems. Other version control systems store information as a list of file-based changes. Git treats your files as a flow of snapshots. Every time you commit git takes a snapshot of your data and stores a reference to that snapshot. For a deeper dive click here.
 
-###What is GitHub?
+**What is GitHub?**
 
 GitHub is a Web-based distributed version control system. GitHub fosters collaborative development by making it easy for developers to communicate with each other. For a deeper dive click https://github.com/features.
 
