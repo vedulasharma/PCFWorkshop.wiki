@@ -1,18 +1,18 @@
-**What is Git?**
+## # **What is Git?**
 
 Git is a version control system that handles data in a different way than traditional version control systems. Other version control systems store information as a list of file-based changes. Git treats your files as a flow of snapshots. Every time you commit git takes a snapshot of your data and stores a reference to that snapshot. For a deeper dive click here.
 
-**What is GitHub?**
+## **What is GitHub?**
 
 GitHub is a Web-based distributed version control system. GitHub fosters collaborative development by making it easy for developers to communicate with each other. For a deeper dive click https://github.com/features.
 
-# **How do Git and GitHub work together?**
+## # **How do Git and GitHub work together?**
 
 The basic GitHub works like this. A repo is created on GitHub by you, another developer, or a member of your team. You then fork that repo to get your very own copy. From here you are free to make and save changes to your copy of the repo. Once your changes are complete you submit a pull request. This notifies the repo maintainers about the changes you'd like them to consider. The master branch remains unchanged at this point. Your changes won't appear in the master branch until a repo maintainer merges them into the master branch. For a deeper dive click here
 
 ![github work flow](https://www.linode.com/docs/assets/git-github-workflow-1000w.png)
 
-###How do I start a project on GitHub
+## How do I start a project on GitHub
 
 1 - Login into github using your credentials at https://github.com
 
