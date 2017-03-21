@@ -29,6 +29,6 @@ The basic GitHub works like this. A repo is created on GitHub by you, another de
 7 - GitHub will automatically check to see if pull requests can be merged. If you are the maintainer of the repo click the Green Merge pull request button on the Pull Request tab.
 
 ## Git Clients
-[Source Tree]https://www.sourcetreeapp.com/
+[Source Tree](https://www.sourcetreeapp.com/)
 
 For a deeper dive click [here](https://help.github.com/enterprise/2.3/user/categories/bootcamp/)
